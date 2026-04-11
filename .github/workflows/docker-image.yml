@@ -12,6 +12,7 @@ on:
         type: choice
         options:
           - dev
+          - vast
           - main
       tag:
         description: '镜像标签'
@@ -21,7 +22,7 @@ on:
 
 env:
   REGISTRY: docker.io
-  IMAGE_NAME: jimboo7339/fntv-proxy
+  IMAGE_NAME: wanggh8/fntv-proxy
 
 jobs:
   build:
